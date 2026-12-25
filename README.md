@@ -1,78 +1,48 @@
-<h1 align="center">Mohamed Montaser Mohamed hasan</h1>
+# Mohamed Montaser
 
-<h4 align="center">Smart Contract Developer | Cybersecurity Engineer</h4>
+Solidity smart-contract developer with a security and testing mindset.
 
-<h4 align="center">Building dApps</h4>
+I build EVM smart contracts with Foundry, focusing on clear accounting, access control, edge-case testing, fuzz tests, deployment scripts, and honest documentation of assumptions and limitations. My background in telecommunications, cybersecurity, and bug bounty shapes how I review failure cases before code reaches users.
 
-<p align="center">
-  <a href="https://www.linkedin.com/" target="https://www.linkedin.com/in/mohamed-montaser-b40007156/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://medium.com/" target="https://medium.com/@themontaserx">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
-  </a>
-  <a href="mailto:mohammedmontaserx@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/mohamed-montaser-b40007156/) · [Medium](https://medium.com/@themontaserx) · [Email](mailto:themontaserx@gmail.com)
 
+## What I build
 
-<hr>
+- ERC-20 and ERC-721 contracts
+- Token vesting, staking, crowdfunding, escrow, and NFT sale contracts
+- Merkle allowlists and phased launches
+- Foundry unit, fuzz, and reentrancy tests
+- Deployment scripts and client-facing documentation
+- Fixes and extensions for existing Solidity code
+- Arabic technical articles and tutorials
 
+## Featured projects
 
-👨‍💻 About Me
+| Project | What it demonstrates | Tests |
+|---|---|---:|
+| [Secure Token Vesting](https://github.com/themontaserx-cpu/secure-token-vesting) | ERC-20 cliff and linear vesting, beneficiary claims, revocation | 14 |
+| [Staking Rewards](https://github.com/themontaserx-cpu/staking-rewards) | Proportional time-based reward accounting | 15 |
+| [Crowdfunding Escrow](https://github.com/themontaserx-cpu/crowdfunding-escrow) | All-or-nothing ETH funding, refunds, reentrancy protection | 16 |
+| [NFT Allowlist Sale](https://github.com/themontaserx-cpu/nft-allowlist-sale) | ERC-721 sale phases, Merkle proofs, supply and wallet limits | 15 |
 
-I'm a Blockchain Developer focused on building and testing smart contracts using Solidity and Foundry.
+Each project includes a deployment script, security considerations, documented limitations, and a README with setup and test instructions.
 
-My interests include Ethereum development, smart contract security, and decentralized applications.
+## Open source and technical content
 
-- ⛓️ Blockchain & Ethereum Development
-- 💻 Solidity Smart Contract Development
-- 🛠️ Foundry Framework (Forge, Cast & Chisel)
-- 🧪 Smart Contract Testing & Fuzz Testing
-- 🚀 Smart Contract Deployment
-- 🔐 Smart Contract Security & Ethical Hacking
+- Contributed Solidity examples for Soroban during the Solang x Soroban Sprint.
+- Fixed a Solang compiler crash; the fix was reviewed and merged upstream.
+- Published an Arabic article and video tutorial explaining a Soroban Registry example: [watch the tutorial](https://youtu.be/iiQHWjOoX1w).
 
-Currently focused on building practical blockchain projects and strengthening my smart contract development and security skills.
+## Tools
 
+Solidity · Foundry · OpenZeppelin Contracts · ERC-20 · ERC-721 · Merkle Proofs · Git · GitHub · Linux · Burp Suite
 
-<hr>
+## How I work
 
+- Start from the rules and failure cases, not only the happy path.
+- Test normal flows, invalid inputs, access control, boundary conditions, and reentrancy where relevant.
+- Document trust assumptions instead of hiding them.
+- Keep deployment configuration and secrets outside the repository.
+- Explain trade-offs in plain language before implementation.
 
-🎯 Technical Focus
-
-Blockchain & Web3
-- Blockchain Fundamentals
-- Ethereum & EVM
-- Solidity
-- Smart Contracts
-- Decentralized Applications (DApps)
-
-Cybersecurity
-- Ethical Hacking
-- Penetration Testing Fundamentals
-- Network Security
-- Linux Fundamentals
-
-Development Tools
-- Burpsuite
-- Remix IDE
-- Foundry
-- Git & GitHub
-
-<hr>
-
-<h3 align="center">💻 Languages & Technologies & Tools</h3>
-
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=solidity,js,ts,python" />
-
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-</p>
+I am expanding this portfolio across DeFi, governance, account abstraction, upgradeable contracts, and smart-contract security.
